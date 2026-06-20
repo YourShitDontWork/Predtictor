@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clean Workspace</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-layout">
+        <aside class="sidebar">
+            <div class="brand">
+                <span class="brand-dot"></span>
+                <h2>Dashboard</h2>
+            </div>
+            <nav class="nav-menu">
+                <button class="nav-btn active" data-target="home">Overview</button>
+                <button class="nav-btn" data-target="analytics">Analytics</button>
+                <button class="nav-btn" data-target="settings">Settings</button>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <header class="top-bar">
+                <h1 id="page-title">Overview</h1>
+                <div class="user-profile">JS</div>
+            </header>
+
+            <section class="content-body">
+                <div class="card status-card">
+                    <h3>Welcome back!</h3>
+                    <p>This is a clean, minimal Windows desktop application shell built with web technologies.</p>
+                    <button class="action-btn" id="greetBtn">Click Me</button>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
